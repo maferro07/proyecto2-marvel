@@ -1,0 +1,14 @@
+# Datos descargados (se obtienen con descargar_datos.sh)
+DATOS/
+
+# Salidas generadas por Spark
+resultados/
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Python
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
