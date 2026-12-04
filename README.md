@@ -10,9 +10,9 @@ calcular los **grados de separación** entre dos personajes con **BFS**.
 
 | Nombre | Aportación |
 |---|---|
-| Jethro Ivann Valle Gomez | Estructura del proyecto, README, descarga de datos y Actividad 2 |
-| _Integrante 2_ | Funciones comunes (`utils.py`) y Actividad 3 (BFS) |
-| _Integrante 3_ | Actividad 1 y notebook ejecutado |
+| María Fernanda Rosales Sánchez| Estructura del proyecto, README, descarga de datos y Actividad 2 |
+| Amayrani Guadalupe Perusquia Gutiérrez | Funciones comunes (`utils.py`) y Actividad 3 (BFS) |
+|  Eduardo Hernández Trejo | Actividad 1 y notebook ejecutado |
 
 ## Dataset
 
