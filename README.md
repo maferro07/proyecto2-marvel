@@ -4,7 +4,7 @@ Análisis de la red de co-apariciones del Universo Marvel con **Apache Spark (Py
 usando RDDs y DataFrames para encontrar a los superhéroes más y menos populares y
 calcular los **grados de separación** entre dos personajes con **BFS**.
 
-**Materia:** Centro de datos (IDIA221)
+**Materia:** Manejo masivo de datos (IDIA221)
 
 ## Integrantes
 
