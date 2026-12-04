@@ -137,7 +137,7 @@ def bfs(nodos, id_destino, max_iteraciones=MAX_ITERACIONES):
         nuevos_nodos = nodos.flatMap(expandir_nodo).reduceByKey(combinar_nodos).cache()
 
         # ¿Ya alcanzamos al destino?
-        datos_destino = nuevos_nodos.lookup(id_destino)
+        datos_destino = nuevos_nodos.filter(lambda n: n[0] == id_destino).map(lambda n: n[1]).collect()
         alcanzados = nuevos_nodos.filter(lambda n: n[1][1] != INFINITO).count()
         print(f"  Iteración {iteracion}: {alcanzados} héroes alcanzados")
 
